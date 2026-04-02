@@ -1,4 +1,4 @@
-package br.edu.cs.poo.ac.bolsa.entidades;
+package br.edu.cs.poo.ac.bolsa.entidade;
 
 import java.math.BigDecimal;
 import java.time.LocalDate;
@@ -21,37 +21,19 @@ public class Investidor {
         this.contatos = contatos;
     }
 
-    public String getNome() {
-        return nome;
-    }
-    public void setNome(String nome) {
-        this.nome = nome;
-    }
+    public String getNome() { return nome; }
+    public void setNome(String nome) { this.nome = nome; }
 
-    public Endereco getEndereco() {
-        return endereco;
-    }
-    public void setEndereco(Endereco endereco) {
-        this.endereco = endereco;
-    }
+    public Endereco getEndereco() { return endereco; }
+    public void setEndereco(Endereco endereco) { this.endereco = endereco; }
 
-    public Contatos getContatos() {
-        return contatos;
-    }
-    public void setContatos(Contatos contatos) {
-        this.contatos = contatos;
-    }
+    public Contatos getContatos() { return contatos; }
+    public void setContatos(Contatos contatos) { this.contatos = contatos; }
 
-    protected LocalDate getDataCriacao() {
-        return dataCriacao;
-    }
-    protected void setDataCriacao(LocalDate dataCriacao) {
-        this.dataCriacao = dataCriacao;
-    }
+    protected LocalDate getDataCriacao() { return dataCriacao; }
+    protected void setDataCriacao(LocalDate dataCriacao) { this.dataCriacao = dataCriacao; }
 
-    public BigDecimal getBonus() {
-        return bonus;
-    }
+    public BigDecimal getBonus() { return bonus; }
 
     public int getIdade() {
         return LocalDate.now().getYear() - dataCriacao.getYear();

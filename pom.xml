@@ -21,6 +21,13 @@
             <version>5.8.2</version>
             <scope>test</scope>
         </dependency>
+        <dependency>
+            <groupId>br.edu.cesarschool</groupId>
+            <artifactId>persistencia-objetos</artifactId>
+            <version>1.0</version>
+            <scope>system</scope>
+            <systemPath>${project.basedir}/lib/PersistenciaObjetos.jar</systemPath>
+        </dependency>
     </dependencies>
 
     <build>

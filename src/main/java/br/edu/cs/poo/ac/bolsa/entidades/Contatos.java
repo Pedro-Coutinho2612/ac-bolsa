@@ -1,13 +1,16 @@
-package br.edu.cs.poo.ac.bolsa.entidade;
+package br.edu.cs.poo.ac.bolsa.entidades; //pacote
 
-public class Contatos {
+public class Contatos { //classe publica
 
+    //atributos privados (são tipo gavetas privadas que guardam a memoria de cada valor da classe)
+    //obs: sem 'final' porque nas classes os valores podem alterar
     private String email;
     private String telefoneFixo;
     private String telefoneCelular;
     private String numeroWhatsApp;
     private String nomeParaContato;
 
+    //construtor publico da classe, quando é chamado ele preenche cada valor:
     public Contatos(String email, String telefoneFixo, String telefoneCelular,
                     String numeroWhatsApp, String nomeParaContato) {
         this.email = email;
@@ -17,6 +20,8 @@ public class Contatos {
         this.nomeParaContato = nomeParaContato;
     }
 
+    //Métodos get públicos (são as "janelas" que permitem ler o que está nos atributos)
+    //Métodos set públicos (permitem modificar o valor que está nos atributos)
     public String getEmail() {
         return email;
     }

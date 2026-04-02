@@ -1,7 +1,9 @@
-package br.edu.cs.poo.ac.bolsa.entidade;
+package br.edu.cs.poo.ac.bolsa.entidades; //pacote
 
-public class Endereco {
+public class Endereco { //classe publica
 
+    //atributos privados (são tipo gavetas privadas que guardam a memoria de cada valor da classe)
+    //obs: sem 'final' porque nas classes os valores podem alterar
     private String logradouro;
     private String cep;
     private String numero;
@@ -10,6 +12,7 @@ public class Endereco {
     private String estado;
     private String cidade;
 
+    //construtor publico da classe, quando é chamado ele preenche cada valor:
     public Endereco(String logradouro, String cep, String numero,
                     String complemento, String pais,
                     String estado, String cidade) {
@@ -22,6 +25,8 @@ public class Endereco {
         this.cidade = cidade;
     }
 
+    //Métodos get públicos (são as "janelas" que permitem ler o que está nos atributos)
+    //Métodos set públicos (permitem modificar o valor que está nos atributos)
     public String getLogradouro() {
         return logradouro;
     }

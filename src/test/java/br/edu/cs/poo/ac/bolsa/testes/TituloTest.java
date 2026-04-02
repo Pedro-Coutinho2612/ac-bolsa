@@ -1,11 +1,11 @@
 package br.edu.cs.poo.ac.bolsa.testes;
 
-import br.edu.cs.poo.ac.bolsa.entidade.Ativo;
-import br.edu.cs.poo.ac.bolsa.entidade.FaixaRenda;
-import br.edu.cs.poo.ac.bolsa.entidade.InvestidorEmpresa;
-import br.edu.cs.poo.ac.bolsa.entidade.InvestidorPessoa;
-import br.edu.cs.poo.ac.bolsa.entidade.StatusTitulo;
-import br.edu.cs.poo.ac.bolsa.entidade.Titulo;
+import br.edu.cs.poo.ac.bolsa.entidades.Ativo;
+import br.edu.cs.poo.ac.bolsa.entidades.FaixaRenda;
+import br.edu.cs.poo.ac.bolsa.entidades.InvestidorEmpresa;
+import br.edu.cs.poo.ac.bolsa.entidades.InvestidorPessoa;
+import br.edu.cs.poo.ac.bolsa.entidades.StatusTitulo;
+import br.edu.cs.poo.ac.bolsa.entidades.Titulo;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import java.math.BigDecimal;

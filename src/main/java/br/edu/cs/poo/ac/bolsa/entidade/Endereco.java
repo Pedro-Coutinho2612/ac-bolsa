@@ -1,6 +1,8 @@
-package br.edu.cs.poo.ac.bolsa.entidades; //pacote
+package br.edu.cs.poo.ac.bolsa.entidade; //pacote
 
-public class Endereco { //classe publica
+import java.io.Serializable;
+
+public class Endereco implements Serializable { //classe publica
 
     //atributos privados (são tipo gavetas privadas que guardam a memoria de cada valor da classe)
     //obs: sem 'final' porque nas classes os valores podem alterar

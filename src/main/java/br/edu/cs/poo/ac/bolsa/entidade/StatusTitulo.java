@@ -1,6 +1,8 @@
-package br.edu.cs.poo.ac.bolsa.entidades; //pacote
+package br.edu.cs.poo.ac.bolsa.entidade; //pacote
 
-public enum StatusTitulo { //enum publico, como o professor pediu
+import java.io.Serializable;
+
+public enum StatusTitulo implements Serializable { //enum publico, como o professor pediu
 
     //possiveis constantes do enum:
     ATIVO(1, "Titulo ativo"),

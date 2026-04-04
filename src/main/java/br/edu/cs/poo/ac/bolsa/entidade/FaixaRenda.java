@@ -1,6 +1,8 @@
-package br.edu.cs.poo.ac.bolsa.entidades; //pacote
+package br.edu.cs.poo.ac.bolsa.entidade; //pacote
 
-public enum FaixaRenda { //enum publico
+import java.io.Serializable;
+
+public enum FaixaRenda implements Serializable { //enum publico
 
     //possiveis constantes do enum:
     REGULAR(1, "Renda regular", 10000.00, 50000.00),

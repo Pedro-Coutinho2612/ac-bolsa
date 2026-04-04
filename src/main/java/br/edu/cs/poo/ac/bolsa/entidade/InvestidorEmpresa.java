@@ -1,4 +1,4 @@
-package br.edu.cs.poo.ac.bolsa.entidades; //pacote
+package br.edu.cs.poo.ac.bolsa.entidade; //pacote
 
 //imports já que esses tipos não são básicos do Java (como String e int por exemplo)
 import java.math.BigDecimal; //para números grandes e com precisão

@@ -22,6 +22,7 @@ public class Contatos { //classe publica
 
     //Métodos get públicos (são as "janelas" que permitem ler o que está nos atributos)
     //Métodos set públicos (permitem modificar o valor que está nos atributos)
+    //podem ser lidos e alterados por qualquer classe
     public String getEmail() {
         return email;
     }

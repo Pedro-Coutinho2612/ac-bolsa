@@ -20,6 +20,9 @@ public class Titulo implements Serializable {
     private LocalDate dataUltimoRendimento;
     private StatusTitulo status;
 
+    // construtor padrão — necessário para o PersistenciaObjetos.jar reconstruir objetos do disco
+    public Titulo() {}
+    
     public Titulo(InvestidorPessoa investidorPessoa,
                   InvestidorEmpresa investidorEmpresa,
                   Ativo ativo,

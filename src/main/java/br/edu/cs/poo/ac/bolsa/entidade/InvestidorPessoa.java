@@ -4,10 +4,12 @@ package br.edu.cs.poo.ac.bolsa.entidade; //pacote
 import java.math.BigDecimal; //para números grandes e com precisão
 import java.time.LocalDate; //representa data
 
+import java.io.Serializable;
+
 //Herança: Significa que InvestidorPessoa herda tudo de Investidor — todos os atributos
 // e métodos. É como se InvestidorPessoa fosse um Investidor com informações
 // extras (cpf, renda, faixaRenda).
-public class InvestidorPessoa extends Investidor {
+public class InvestidorPessoa extends Investidor implements Serializable{
 
     //atributos privados (são tipo gavetas privadas que guardam a
     // memoria de cada valor da classe)
@@ -15,6 +17,9 @@ public class InvestidorPessoa extends Investidor {
     private String cpf;
     private double renda;
     private FaixaRenda faixaRenda;
+
+    // construtor padrão — necessário para o PersistenciaObjetos.jar reconstruir objetos do disco
+    public InvestidorPessoa() {}
 
     //construtor público da classe, quando é chamado ele preenche cada valor:
     //obs: nesse caso também são passados como parâmetros os

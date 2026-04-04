@@ -14,6 +14,9 @@ public class Endereco implements Serializable { //classe publica
     private String estado;
     private String cidade;
 
+    // construtor padrão — necessário para o PersistenciaObjetos.jar reconstruir objetos do disco
+    public Endereco() {}
+
     //construtor publico da classe, quando é chamado ele preenche cada valor:
     public Endereco(String logradouro, String cep, String numero,
                     String complemento, String pais,

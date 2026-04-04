@@ -12,6 +12,9 @@ public class Contatos implements Serializable { //classe publica
     private String numeroWhatsApp;
     private String nomeParaContato;
 
+    // construtor padrão — necessário para o PersistenciaObjetos.jar reconstruir objetos do disco
+    public Contatos() {}
+
     //construtor publico da classe, quando é chamado ele preenche cada valor:
     public Contatos(String email, String telefoneFixo, String telefoneCelular,
                     String numeroWhatsApp, String nomeParaContato) {

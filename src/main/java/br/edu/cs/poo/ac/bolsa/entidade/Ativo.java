@@ -13,6 +13,9 @@ public class Ativo implements Serializable {
     private FaixaRenda faixaMinimaPermitida;
     private int prazoEmMeses;
 
+    // construtor padrão — necessário para o PersistenciaObjetos.jar reconstruir objetos do disco
+    public Ativo() {}
+
     public Ativo(long codigo, String descricao,
                  double valorMinimoAplicacao, double valorMaximoAplicacao,
                  double taxaMensalMinima, double taxaMensalMaxima,

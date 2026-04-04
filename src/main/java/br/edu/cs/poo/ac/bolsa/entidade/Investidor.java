@@ -15,9 +15,12 @@ public class Investidor implements Serializable { //classe pública
     private Endereco endereco; //Composição: a classe Investidor
     // recebeu como atributo um objeto de outra classe (a classe Endereco)
     private LocalDate dataCriacao;
-    private BigDecimal bonus;
+    private BigDecimal bonus = BigDecimal.ZERO; //definido como zero no início (entrega 4)
     private Contatos contatos; //Composição: a classe Investidor
     // recebeu como atributo um objeto de outra classe (a classe Contatos)
+
+    // construtor padrão — necessário para o PersistenciaObjetos.jar reconstruir objetos do disco
+    public Investidor() {}
 
     //construtor público da classe, quando é chamado ele preenche cada valor:
     public Investidor(String nome, Endereco endereco,

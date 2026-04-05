@@ -23,7 +23,9 @@ public class DAOAtivo extends DAOGenerico {
         if (buscar(ativo.getCodigo()) == null) { // verifica se já existe
             cadastro.incluir(ativo, "" + ativo.getCodigo()); // salva no disco usando o código como chave
             return true;
-        } else {
+        }
+
+        else {
             return false; // já existe, não inclui
         }
     }
@@ -34,7 +36,9 @@ public class DAOAtivo extends DAOGenerico {
         if (buscar(ativo.getCodigo()) != null) { // verifica se existe
             cadastro.alterar(ativo, "" + ativo.getCodigo()); // atualiza no disco
             return true;
-        } else {
+        }
+
+        else {
             return false; // não existe, não altera
         }
     }
@@ -45,7 +49,9 @@ public class DAOAtivo extends DAOGenerico {
         if (buscar(codigo) != null) { // verifica se existe
             cadastro.excluir("" + codigo); // remove do disco
             return true;
-        } else {
+        }
+
+        else {
             return false; // não existe, não exclui
         }
     }

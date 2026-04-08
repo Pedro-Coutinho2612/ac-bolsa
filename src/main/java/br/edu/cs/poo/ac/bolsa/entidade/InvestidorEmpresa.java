@@ -60,5 +60,5 @@ public class InvestidorEmpresa extends Investidor implements Serializable{
     }
     public void setDataAbertura(LocalDate dataAbertura) {
         setDataCriacao(dataAbertura);
-    }
+        }
 }
